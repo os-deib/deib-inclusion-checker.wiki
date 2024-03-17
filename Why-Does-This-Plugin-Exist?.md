@@ -1,1 +1,5 @@
-Birgit to complete
+The "Inclusive Language Checker for Open-Source Contributors" project is born out of a commitment to enhancing inclusivity within the WordPress community and beyond. This initiative focuses on creating tools and templates that empower contributors to produce content that is not only accessible and inclusive but also resonant across diverse audiences. It tackles significant hurdles such as the absence of universally accessible documentation guidelines and the inconsistency in language use across different teams.
+
+At the heart of this project is the drive to eliminate barriers posed by informal language and technical jargon, making open-source platforms more welcoming to individuals less familiar with English subtleties. The plugin developed from this endeavor serves a dual purpose: aiding content creators in refining their work for greater inclusivity and ensuring that the end-users, regardless of their background or abilities, can access and understand the information presented.
+
+This effort is not solely about improving the WordPress ecosystem; it aims to set a precedent for inclusivity practices in open-source projects worldwide. By contributing to or utilizing this plugin, individuals join a movement towards a more inclusive digital space where every piece of content is crafted with consideration for global and diverse audiences.
