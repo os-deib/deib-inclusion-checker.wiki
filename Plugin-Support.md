@@ -1,6 +1,6 @@
 # Forms
 GH Resource: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
-1. Bug Report
+1. Bug Report (Drafted)
 2. Submit a translation
 3. Submit new vocabulary
 # Workflows
