@@ -7,18 +7,18 @@ Welcome to the DEIB Inclusion Checker documentation! This guide will walk you th
 # 1. Installation
 To install the DEIB Inclusion Checker, follow these steps:
 
-1. Log in to your WordPress admin dashboard.
-2. Navigate to the Plugins menu and click on "Add New."
-3. In the search bar, type "DEIB Inclusion Checker" and press Enter.
+After logging in to your WordPress admin dashboard.
+1. Navigate to the Plugins menu and click on "Add New."
+2. In the search bar, type "DEIB Inclusion Checker" and press Enter.
+3. Locate the DEIB Inclusion Checker plugin in the search results.
 
 ![DEIB-step-no-1](https://github.com/os-deib/deib-inclusion-checker/assets/100691918/c8b74887-8275-458a-b976-2d1490bf13f9)
 
-4. Locate the DEIB Inclusion Checker plugin in the search results.
-5. Click the "Install Now" button next to the Plugin Checker plugin.
+4. Click the "Install Now" button next to the Plugin Checker plugin.
 
 ![DEIB-step-no-2](https://github.com/os-deib/deib-inclusion-checker/assets/100691918/8a32933c-f62c-4618-98ea-c0acbe5fc4ee)
 
-6. Once installed, click the "Activate" button to activate the plugin on your site.
+5. Once installed, click the "Activate" button to activate the plugin on your site.
 
 <img width="1435" alt="Screenshot 2024-03-18 at 09 55 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/7fd4d0df-4e33-44da-95d8-6f90154b51e6">
 
