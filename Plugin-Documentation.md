@@ -2,7 +2,7 @@
 1. Go to the plugin section of the Wordpress Dashboard:
 <img width="1431" alt="Screenshot 2024-03-18 at 09 55 07" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/834475cf-2f2d-4fd8-ba0a-f4960ce7fe21">
 
-2. Activate the Inclusion Plugin by ticking the checkbox:
+2. Activate the DEIB Inclusion Checker Plugin by ticking the checkbox:
 <img width="1435" alt="Screenshot 2024-03-18 at 09 55 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/7fd4d0df-4e33-44da-95d8-6f90154b51e6">
 
 3.<img width="1439" alt="Screenshot 2024-03-18 at 09 55 29" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/0cfe150b-44b5-4ded-86fd-328a62490135">
