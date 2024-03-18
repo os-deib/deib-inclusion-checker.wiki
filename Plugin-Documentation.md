@@ -1,18 +1,46 @@
+Welcome to the DEIB Inclusion Checker documentation! This guide will walk you through the process of using the DEIB Inclusion Checker for WordPress. DEIB Inclusion Checker is a powerful tool designed to help 
 
-1. Go to the plugin section of the Wordpress Dashboard:
+# Table of Contents
+Installation
+Getting Started
+Using DEIB Inclusion Checker
+
+# 1. Installation
+To install the DEIB Inclusion Checker, follow these steps:
+
+Log in to your WordPress admin dashboard.
+Navigate to the Plugins menu and click on "Add New."
+In the search bar, type "DEIB Inclusion Checker" and press Enter.
+Locate the DEIB Inclusion Checker plugin in the search results.
+Click the "Install Now" button next to the Plugin Checker plugin.
+
 <img width="1431" alt="Screenshot 2024-03-18 at 09 55 07" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/834475cf-2f2d-4fd8-ba0a-f4960ce7fe21">
 
-2. Activate the DEIB Inclusion Checker Plugin by ticking the checkbox:
+Once installed, click the "Activate" button to activate the plugin on your site.
+
 <img width="1435" alt="Screenshot 2024-03-18 at 09 55 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/7fd4d0df-4e33-44da-95d8-6f90154b51e6">
 
-3.<img width="1439" alt="Screenshot 2024-03-18 at 09 55 29" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/0cfe150b-44b5-4ded-86fd-328a62490135">
+# 2. Getting Started
+After activating the DEIB Inclusion Checker, you can access its features from the WordPress admin dashboard. Here's how to get started:
 
-5.<img width="1434" alt="Screenshot 2024-03-18 at 09 55 41" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a6213770-8e8f-4fa7-9c95-3b5925e79eed">
+Go to the Plugins menu and click on "DEIB Inclusion Checker".
 
-6.<img width="1436" alt="Screenshot 2024-03-18 at 09 55 54" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a5ad1656-16a4-4d39-83ba-2b72c8df7f8d">
 
-7.<img width="1433" alt="Screenshot 2024-03-18 at 09 57 38" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/55e13f5e-f5a7-4d01-99d3-971200331d73">
+# 3. DEIB Inclusion Checker
+Plugin Checker offers several features to help you manage your plugins effectively:
 
-8.<img width="1436" alt="Screenshot 2024-03-18 at 09 59 10" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/c11c840f-c680-45fe-a465-e79aa62417ea">
+Here is an example of editing a draft:
 
-9.<img width="1439" alt="Screenshot 2024-03-18 at 10 01 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/ea4bf6e5-0623-40f5-aab7-ca1cc307318d">
+<img width="1439" alt="Screenshot 2024-03-18 at 09 55 29" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/0cfe150b-44b5-4ded-86fd-328a62490135">
+
+DEIB Inclusion Checker
+
+<img width="1434" alt="Screenshot 2024-03-18 at 09 55 41" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a6213770-8e8f-4fa7-9c95-3b5925e79eed">
+
+<img width="1436" alt="Screenshot 2024-03-18 at 09 55 54" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a5ad1656-16a4-4d39-83ba-2b72c8df7f8d">
+
+<img width="1433" alt="Screenshot 2024-03-18 at 09 57 38" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/55e13f5e-f5a7-4d01-99d3-971200331d73">
+
+<img width="1436" alt="Screenshot 2024-03-18 at 09 59 10" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/c11c840f-c680-45fe-a465-e79aa62417ea">
+
+<img width="1439" alt="Screenshot 2024-03-18 at 10 01 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/ea4bf6e5-0623-40f5-aab7-ca1cc307318d">
