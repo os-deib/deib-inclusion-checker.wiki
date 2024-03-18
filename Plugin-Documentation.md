@@ -38,18 +38,20 @@ Open the WordPress block editor to create or edit a post or page.
 
 Locate the DEIB Inclusion Checker panel on the right side of the screen to access plugin details, settings, and documentation.
 
-<img width="1434" alt="Screenshot 2024-03-18 at 09 55 41" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a6213770-8e8f-4fa7-9c95-3b5925e79eed">
+<img width="1433" alt="Screenshot 2024-03-18 at 10 38 43" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/3e1fe930-af68-4c86-9340-61f898d1bfed">
+
 
 On this side, the words that can be enhanced for DEI will be listed. 
 By accessing "Why?", users can read the reasons behind the suggestions for improvement and get suggestions on how to enhance them.
 
-<img width="1436" alt="Screenshot 2024-03-18 at 09 55 54" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a5ad1656-16a4-4d39-83ba-2b72c8df7f8d">
+<img width="1434" alt="Screenshot 2024-03-18 at 10 38 57" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/2081c425-0afe-4980-a731-4d2a7ceadeb4">
+
 
 Here is an example of a new post:
 
-<img width="1433" alt="Screenshot 2024-03-18 at 09 57 38" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/55e13f5e-f5a7-4d01-99d3-971200331d73">
+<img width="1430" alt="Screenshot 2024-03-18 at 10 56 47" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/8c2fdc97-d032-46cb-9952-8d83abffcc17">
+
 
 The DEIB Inclusion Checker Section will appear once the "Publish" button is clicked.
-<img width="1436" alt="Screenshot 2024-03-18 at 09 59 10" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/c11c840f-c680-45fe-a465-e79aa62417ea">
 
-
+<img width="1433" alt="Screenshot 2024-03-18 at 10 39 35" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/7df693f5-f543-416c-9865-b952c713e873">
