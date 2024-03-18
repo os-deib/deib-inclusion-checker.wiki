@@ -38,13 +38,16 @@ Locate the DEIB Inclusion Checker panel on the right side of the screen to acces
 <img width="1434" alt="Screenshot 2024-03-18 at 09 55 41" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a6213770-8e8f-4fa7-9c95-3b5925e79eed">
 
 On this side, the words that can be enhanced for DEI will be listed. 
+By accessing "Why?", users can read the reasons behind the suggestions for improvement and get suggestions on how to enhance them.
 
 <img width="1436" alt="Screenshot 2024-03-18 at 09 55 54" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a5ad1656-16a4-4d39-83ba-2b72c8df7f8d">
 
-By accessing "Why?", users can read the reasons behind the suggestions for improvement and get suggestions on how to enhance them.
+Here is an example of a new article:
 
 <img width="1433" alt="Screenshot 2024-03-18 at 09 57 38" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/55e13f5e-f5a7-4d01-99d3-971200331d73">
 
+Here is an example of a new post:
 <img width="1436" alt="Screenshot 2024-03-18 at 09 59 10" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/c11c840f-c680-45fe-a465-e79aa62417ea">
 
+The DEIB Inclusion Checker Section will appear once the "Publish" button is clicked.
 <img width="1439" alt="Screenshot 2024-03-18 at 10 01 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/ea4bf6e5-0623-40f5-aab7-ca1cc307318d">
