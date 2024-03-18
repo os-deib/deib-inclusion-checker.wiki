@@ -11,7 +11,8 @@ To install the DEIB Inclusion Checker, follow these steps:
 2. Navigate to the Plugins menu and click on "Add New."
 3. In the search bar, type "DEIB Inclusion Checker" and press Enter.
 
-<img width="1437" alt="Screenshot 2024-03-18 at 10 18 50" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/27be02ab-1ea3-4301-8062-d274136eb42b">
+![DEIB-step-no-1](https://github.com/os-deib/deib-inclusion-checker/assets/100691918/49f47036-312e-4974-b163-14a36e442f56)
+
 
 4. Locate the DEIB Inclusion Checker plugin in the search results.
 5. Click the "Install Now" button next to the Plugin Checker plugin.
