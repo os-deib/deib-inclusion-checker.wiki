@@ -1,4 +1,4 @@
-Welcome to the DEIB Inclusion Checker documentation! This guide will walk you through the process of using the DEIB Inclusion Checker for WordPress. DEIB Inclusion Checker is a powerful tool designed to help 
+Welcome to the DEIB Inclusion Checker documentation! This guide will walk you through the process of using the DEIB Inclusion Checker for WordPress. DEIB Inclusion Checker is a WordPress plugin designed to empower website owners and administrators in promoting diversity, equity, inclusion, and belonging (DEIB) within their online communities. This powerful tool offers comprehensive features and functionalities aimed at fostering an inclusive digital environment for all users.
 
 # Table of Contents
 Installation
