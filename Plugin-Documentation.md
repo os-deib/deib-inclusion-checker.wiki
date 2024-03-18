@@ -29,15 +29,19 @@ Go to the Plugins menu and click on "DEIB Inclusion Checker".
 # 3. DEIB Inclusion Checker
 Plugin Checker offers several features to help you manage your plugins effectively:
 
-Here is an example of editing a draft:
+Open the WordPress block editor to create or edit a post or page.
 
 <img width="1439" alt="Screenshot 2024-03-18 at 09 55 29" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/0cfe150b-44b5-4ded-86fd-328a62490135">
 
-DEIB Inclusion Checker
+Locate the DEIB Inclusion Checker panel on the right side of the screen to access plugin details, settings, and documentation.
 
 <img width="1434" alt="Screenshot 2024-03-18 at 09 55 41" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a6213770-8e8f-4fa7-9c95-3b5925e79eed">
 
+On this side, the words that can be enhanced for DEI will be listed. 
+
 <img width="1436" alt="Screenshot 2024-03-18 at 09 55 54" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a5ad1656-16a4-4d39-83ba-2b72c8df7f8d">
+
+By accessing "Why?", users can read the reasons behind the suggestions for improvement and get suggestions on how to enhance them.
 
 <img width="1433" alt="Screenshot 2024-03-18 at 09 57 38" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/55e13f5e-f5a7-4d01-99d3-971200331d73">
 
