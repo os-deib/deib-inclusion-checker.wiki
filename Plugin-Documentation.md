@@ -27,20 +27,19 @@ To use the DEIB Inclusion Checker, please follow the steps below.
 
 1. Open the WordPress block editor to create or edit a post or page.
 
-<img width="1439" alt="Screenshot 2024-03-18 at 09 55 29" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/0cfe150b-44b5-4ded-86fd-328a62490135">
+<img width="1438" alt="Screenshot 2024-03-18 at 11 04 45" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/3911cdeb-61d5-458f-80e1-e3fafb01facf">
 
 2. Locate the DEIB Inclusion Checker panel on the right side of the screen to access plugin details, settings, and documentation.
-
-<img width="1433" alt="Screenshot 2024-03-18 at 10 38 43" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/3e1fe930-af68-4c86-9340-61f898d1bfed">
-
 3. On this side, the words that can be enhanced for DEIB will be listed. By accessing "Why?", users can read the reasons behind the suggestions for improvement and get suggestions on how to enhance them.
 
-<img width="1434" alt="Screenshot 2024-03-18 at 10 38 57" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/2081c425-0afe-4980-a731-4d2a7ceadeb4">
+![DEIB-step-no-3](https://github.com/os-deib/deib-inclusion-checker/assets/100691918/1f6f13c0-1718-4311-9c28-943ccadd27ae)
+
 
 Here is an example of a new post:
 
 <img width="1430" alt="Screenshot 2024-03-18 at 10 56 47" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/8c2fdc97-d032-46cb-9952-8d83abffcc17">
 
 4. The DEIB Inclusion Checker Section will reappear if the "Publish" button is clicked.
+![DEIB-step-no-4](https://github.com/os-deib/deib-inclusion-checker/assets/100691918/cf9f8e3d-3797-4ba2-b5dd-0d91e73b3df4)
 
-<img width="1433" alt="Screenshot 2024-03-18 at 10 39 35" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/7df693f5-f543-416c-9865-b952c713e873">
+
