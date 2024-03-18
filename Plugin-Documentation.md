@@ -11,6 +11,8 @@ To install the DEIB Inclusion Checker, follow these steps:
 Log in to your WordPress admin dashboard.
 Navigate to the Plugins menu and click on "Add New."
 In the search bar, type "DEIB Inclusion Checker" and press Enter.
+<img width="1439" alt="Screenshot 2024-03-18 at 10 01 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/ea4bf6e5-0623-40f5-aab7-ca1cc307318d">
+
 Locate the DEIB Inclusion Checker plugin in the search results.
 Click the "Install Now" button next to the Plugin Checker plugin.
 
@@ -42,12 +44,11 @@ By accessing "Why?", users can read the reasons behind the suggestions for impro
 
 <img width="1436" alt="Screenshot 2024-03-18 at 09 55 54" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/a5ad1656-16a4-4d39-83ba-2b72c8df7f8d">
 
-Here is an example of a new article:
+Here is an example of a new post:
 
 <img width="1433" alt="Screenshot 2024-03-18 at 09 57 38" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/55e13f5e-f5a7-4d01-99d3-971200331d73">
 
-Here is an example of a new post:
+The DEIB Inclusion Checker Section will appear once the "Publish" button is clicked.
 <img width="1436" alt="Screenshot 2024-03-18 at 09 59 10" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/c11c840f-c680-45fe-a465-e79aa62417ea">
 
-The DEIB Inclusion Checker Section will appear once the "Publish" button is clicked.
-<img width="1439" alt="Screenshot 2024-03-18 at 10 01 15" src="https://github.com/os-deib/deib-inclusion-checker/assets/100691918/ea4bf6e5-0623-40f5-aab7-ca1cc307318d">
+
